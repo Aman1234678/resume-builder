@@ -1,0 +1,164 @@
+{
+  "app": "resume-builder",
+  "version": 1,
+  "savedAt": "2026-01-01T00:00:00.000Z",
+  "template": "minimal",
+  "order": [
+    "summary",
+    "experience",
+    "education",
+    "projects",
+    "skills",
+    "certifications",
+    "achievements",
+    "languages"
+  ],
+  "data": {
+    "basics": {
+      "name": "Anjali Menon",
+      "title": "Senior Frontend Engineer",
+      "email": "anjali.menon@example.com",
+      "phone": "+91 98765 43210",
+      "location": "Kochi, Kerala, India",
+      "website": "anjalimenon.example.com",
+      "linkedin": "github.com/anjalimenon"
+    },
+    "summary": "Frontend engineer with seven years of experience building fast, accessible web applications. Comfortable across the stack, with a focus on design systems, performance and developer experience. Enjoys mentoring and turning ambiguous product ideas into reliable, well-tested interfaces.",
+    "experience": [
+      {
+        "role": "Senior Frontend Engineer",
+        "company": "Northwind Labs",
+        "location": "Bengaluru, India",
+        "start": "Mar 2022",
+        "end": "Present",
+        "bullets": "Led migration of a 200-page admin portal from legacy jQuery to React, cutting page load time by 48%.\nDesigned a shared component library used by 6 product teams, reducing duplicated UI code by 35%.\nIntroduced automated accessibility checks in CI, raising the Lighthouse accessibility score from 71 to 96.\nMentored four junior developers through code reviews, pairing sessions and weekly design clinics.\nPartnered with design and product to ship a self-serve onboarding flow that lifted activation by 18%."
+      },
+      {
+        "role": "Frontend Developer",
+        "company": "Brightside Software",
+        "location": "Kochi, India",
+        "start": "Jun 2019",
+        "end": "Feb 2022",
+        "bullets": "Built customer-facing dashboards in React and TypeScript serving over 40,000 monthly active users.\nReplaced ad-hoc state handling with a predictable data layer, removing a class of recurring UI bugs.\nImproved Core Web Vitals across the marketing site through image optimisation and code splitting.\nWrote unit and end-to-end tests that raised coverage on critical flows from 22% to 78%."
+      },
+      {
+        "role": "Software Engineering Intern",
+        "company": "Quanta Systems",
+        "location": "Chennai, India",
+        "start": "Jan 2019",
+        "end": "May 2019",
+        "bullets": "Implemented a reporting module in Node.js and PostgreSQL used by the internal finance team.\nDocumented REST endpoints and onboarding steps, shortening new-hire setup from two days to half a day."
+      },
+      {
+        "role": "Teaching Assistant, Web Technologies",
+        "company": "National Institute of Technology",
+        "location": "Calicut, India",
+        "start": "Aug 2017",
+        "end": "Dec 2018",
+        "bullets": "Ran weekly lab sessions for 60 undergraduates covering HTML, CSS, JavaScript and HTTP fundamentals.\nGraded assignments and held office hours, receiving a 4.8 / 5 student feedback rating."
+      }
+    ],
+    "education": [
+      {
+        "school": "National Institute of Technology Calicut",
+        "degree": "M.Tech, Computer Science",
+        "location": "Calicut, India",
+        "start": "2017",
+        "end": "2019",
+        "details": "CGPA 9.1/10. Thesis: Rendering performance of component-based web interfaces."
+      },
+      {
+        "school": "Cochin University of Science and Technology",
+        "degree": "B.Tech, Information Technology",
+        "location": "Kochi, India",
+        "start": "2013",
+        "end": "2017",
+        "details": "First class with distinction. Final-year project: offline-first note-taking app."
+      }
+    ],
+    "projects": [
+      {
+        "name": "OpenForms",
+        "link": "github.com/anjalimenon/openforms",
+        "tech": "React, Vite, IndexedDB",
+        "bullets": "Offline-first form builder with JSON import and export.\nOver 1,200 GitHub stars and 30 external contributors.\nFully keyboard accessible, with screen-reader tested drag and drop."
+      },
+      {
+        "name": "Transit Pulse",
+        "link": "transitpulse.example.com",
+        "tech": "TypeScript, D3, Node.js",
+        "bullets": "Real-time city bus tracker rendering 800 vehicles at 60 fps.\nAdopted by a regional transport authority for public arrival boards."
+      },
+      {
+        "name": "Pixel Garden",
+        "link": "github.com/anjalimenon/pixel-garden",
+        "tech": "Canvas, Web Audio",
+        "bullets": "Generative art toy with shareable seeds and procedural sound."
+      }
+    ],
+    "skills": [
+      {
+        "group": "Languages",
+        "items": "JavaScript, TypeScript, HTML, CSS, SQL, Python"
+      },
+      {
+        "group": "Frameworks",
+        "items": "React, Next.js, Vite, Node.js, Express, Tailwind CSS"
+      },
+      {
+        "group": "Tooling",
+        "items": "Git, Docker, GitHub Actions, Playwright, Jest, Storybook, Figma"
+      },
+      {
+        "group": "Practices",
+        "items": "Accessibility (WCAG 2.2), performance budgets, design systems, code review"
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Google UX Design Certificate",
+        "issuer": "Coursera",
+        "date": "2023"
+      },
+      {
+        "name": "Certified Accessibility Specialist (preparatory)",
+        "issuer": "IAAP",
+        "date": "2022"
+      },
+      {
+        "name": "AWS Certified Cloud Practitioner",
+        "issuer": "Amazon Web Services",
+        "date": "2021"
+      }
+    ],
+    "achievements": [
+      {
+        "text": "Winner, Smart India Hackathon 2018 (software edition), national finals."
+      },
+      {
+        "text": "Speaker at ReactConf India 2023: 'Accessible drag and drop that actually works'."
+      },
+      {
+        "text": "Employee of the year 2023 at Northwind Labs for the design system rollout."
+      }
+    ],
+    "languages": [
+      {
+        "name": "English",
+        "level": "Fluent"
+      },
+      {
+        "name": "Malayalam",
+        "level": "Native"
+      },
+      {
+        "name": "Hindi",
+        "level": "Professional"
+      },
+      {
+        "name": "Tamil",
+        "level": "Conversational"
+      }
+    ]
+  }
+}

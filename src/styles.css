@@ -1,0 +1,93 @@
+:root{--ink:#1d2a2f;--mut:#5d6b70;--line:#d5dde0;--bg:#e6ebee;--acc:#0f5c63;--acc2:#e8f1f2;--bad:#a4262c;font-family:Inter,system-ui,sans-serif;color:var(--ink)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);font-size:14px}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:1px solid var(--line);background:#fff;border-radius:6px;padding:7px 12px}
+button:hover:not(:disabled){border-color:var(--acc)}button:disabled{opacity:.4;cursor:default}
+button.primary{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
+button.danger{color:var(--bad)}button.sm{padding:4px 9px;font-size:13px}
+button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+:focus-visible{outline:3px solid #f2a900;outline-offset:2px}
+.app{height:100vh;display:flex;flex-direction:column}
+.topbar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding:10px 16px;background:#fff;border-bottom:1px solid var(--line)}
+.topbar h1{font-size:17px;margin:0 auto 0 0}.tpl,.actions{display:flex;gap:6px;flex-wrap:wrap}
+.tabs{display:none}
+.main{flex:1;display:flex;min-height:0}
+.pane-form{flex:0 0 min(46%,560px);overflow:auto;padding:14px;background:#f8fafb;border-right:1px solid var(--line)}
+.pane-preview{flex:1;overflow:auto;padding:18px 12px;text-align:center}
+.zoomer{display:inline-block;text-align:left}
+.preview-note{font-size:12px;color:var(--mut);margin:10px 0 0}
+details{background:#fff;border:1px solid var(--line);border-radius:8px;margin:0 0 10px;padding:0 12px}
+summary{cursor:pointer;font-weight:600;padding:11px 0}details[open]>summary{border-bottom:1px solid var(--line);margin-bottom:10px}
+details>:last-child{margin-bottom:12px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px 10px}.full{grid-column:1/-1}
+.field label{display:block;font-size:12.5px;color:var(--mut);margin-bottom:3px}
+.field input,.field textarea{width:100%;padding:7px 8px;border:1px solid var(--line);border-radius:6px;background:#fff}
+textarea{resize:vertical}
+.entry-card{border:1px solid var(--line);border-radius:8px;margin:0 0 10px;padding:10px;background:#fbfcfc}
+.entry-card legend{font-size:12.5px;color:var(--mut);padding:0 4px}
+.btnrow{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.muted{color:var(--mut);margin:6px 0}
+.order{list-style:none;margin:0;padding:0;display:grid;gap:5px}
+.order li{display:flex;align-items:center;gap:8px;padding:5px 8px;border:1px solid var(--line);border-radius:6px;background:#fff;cursor:grab}
+.order li.dragging{opacity:.4}.order .nm{flex:1}.grip{color:var(--mut);letter-spacing:-2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.errors{background:#fdecea;border-bottom:1px solid #e8b4b0;color:var(--bad);padding:8px 16px;display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.errors ul{margin:0;padding-left:18px}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:9px 16px;border-radius:8px;z-index:9}
+
+/* ---------- A4 sheet ---------- */
+.sheet{position:relative;width:210mm;min-height:297mm;padding:14mm;background:#fff;box-shadow:0 2px 12px rgba(0,0,0,.18);margin:0 auto}
+.guides{position:absolute;left:0;right:0;top:14mm;bottom:0;pointer-events:none;background:linear-gradient(to bottom,transparent calc(100% - 1px),#e57373 0) 0 0/100% 269mm repeat-y}
+.resume{font-size:10pt;line-height:1.4;color:#1a1a1a}
+.resume h1,.resume h2,.resume p,.resume ul{margin:0}
+.resume ul{padding-left:1.15em}.resume li{break-inside:avoid;margin-top:1px}
+.entry{break-inside:avoid;margin-top:7px}
+.sec h2{break-after:avoid;break-inside:avoid}
+.sec{margin-top:14px}
+.row{display:flex;justify-content:space-between;gap:12px}
+.dim{color:#555;white-space:nowrap}.sub{color:#444}
+.contact span+span::before{content:"|";margin:0 .6em;color:#aaa}
+.head{break-inside:avoid;break-after:avoid}
+
+/* 1. Minimal */
+.t-minimal{font-family:Inter,sans-serif}
+.t-minimal h1{font-size:25pt;font-weight:600;letter-spacing:-.02em;line-height:1.1}
+.t-minimal .title{font-size:11.5pt;color:#444;margin-top:3px}
+.t-minimal .contact{margin-top:8px;font-size:9pt;color:#444}
+.t-minimal h2{font-size:10.5pt;font-weight:600;padding-bottom:3px;border-bottom:1px solid #bbb}
+/* 2. Modern two-column */
+.t-modern{font-family:Inter,sans-serif;font-size:9.5pt}
+.t-modern .head{background:#0f5c63;color:#fff;padding:7mm 7mm;border-radius:3px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.t-modern h1{font-size:23pt;font-weight:600;line-height:1.1}.t-modern .title{margin-top:3px;font-size:11pt;opacity:.92}
+.t-modern .contact{margin-top:7px;font-size:9pt}.t-modern .contact span+span::before{color:#9cc8cc}
+.t-modern .cols{display:grid;grid-template-columns:55mm 1fr;gap:0 9mm;margin-top:4mm}
+.t-modern aside .sec:first-child,.t-modern main .sec:first-child{margin-top:0}
+.t-modern aside{border-right:1px solid #cfe0e2;padding-right:6mm}
+.t-modern h2{font-size:10.5pt;font-weight:600;color:#0f5c63;padding-left:7px;border-left:3px solid #0f5c63}
+.t-modern aside .row{display:block}.t-modern aside .dim{display:block;white-space:normal}
+/* 3. Traditional academic */
+.t-academic{font-family:Lora,Georgia,serif;font-size:10.5pt;line-height:1.45}
+.t-academic .head{text-align:center;border-bottom:2px solid #1a1a1a;padding-bottom:8px}
+.t-academic h1{font-size:22pt;font-weight:700}.t-academic .title{font-style:italic;margin-top:2px}
+.t-academic .contact{margin-top:6px;font-size:9.5pt}
+.t-academic h2{font-size:12pt;font-weight:700;font-variant:small-caps;letter-spacing:.04em;border-bottom:1px solid #1a1a1a;padding-bottom:1px}
+.t-academic .dim{font-style:italic;color:#333}
+.t-academic .s-summary p{text-align:justify}
+
+/* ---------- Mobile ---------- */
+@media(max-width:900px){
+ .tabs{display:flex;gap:6px;padding:8px 12px;background:#fff;border-bottom:1px solid var(--line)}.tabs button{flex:1}
+ .main{display:block;overflow:auto}.pane-form{border:0}
+ .app[data-tab=form] .pane-preview,.app[data-tab=preview] .pane-form{display:none}
+ .grid2{grid-template-columns:1fr}.topbar h1{flex-basis:100%}
+}
+/* ---------- Print / PDF ---------- */
+@page{size:A4;margin:14mm}
+@media print{
+ html,body,.app,.main{height:auto!important;overflow:visible!important;display:block!important;background:#fff!important}
+ .topbar,.tabs,.pane-form,.toast,.errors,.preview-note,.guides{display:none!important}
+ .pane-preview{display:block!important;overflow:visible!important;padding:0!important}
+ .zoomer{zoom:1!important;display:block!important}
+ .sheet{width:auto!important;min-height:0!important;padding:0!important;box-shadow:none!important;margin:0!important}
+}
